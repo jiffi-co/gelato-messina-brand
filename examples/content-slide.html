@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gelato Messina — Content Slide</title>
+<link rel="stylesheet" href="../tokens/tokens.css" />
+<link rel="stylesheet" href="../fonts/fonts.css" />
+<style>
+  html, body { margin: 0; }
+  .slide {
+    width: 1280px; height: 720px; box-sizing: border-box;
+    background: var(--brand-bg-default);
+    color: var(--brand-text-primary);
+    font-family: var(--type-body), system-ui, sans-serif;
+    padding: 80px; display: flex; flex-direction: column;
+  }
+  .kicker { text-transform: uppercase; letter-spacing: 0.2em; font-size: 16px; font-weight: 600; color: var(--brand-accent-secondary); margin-bottom: 16px; }
+  .title {
+    font-family: var(--type-display), sans-serif;
+    text-transform: uppercase; letter-spacing: var(--type-tracking-display);
+    font-size: 64px; line-height: 0.95; margin: 0 0 48px;
+  }
+  .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; flex: 1; }
+  .stat { border-top: 4px solid var(--brand-border-default); padding-top: 20px; }
+  .stat .n { font-family: var(--type-display), sans-serif; font-size: 72px; line-height: 1; }
+  .stat .l { font-size: 20px; margin-top: 8px; }
+  .footer { display: flex; justify-content: space-between; align-items: center; font-size: 15px; opacity: 0.7; }
+  .wordmark { height: 24px; }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="kicker">By the numbers</div>
+    <h2 class="title">Not done in small measures</h2>
+    <div class="cols">
+      <div class="stat"><div class="n">40</div><div class="l">flavours in every cabinet</div></div>
+      <div class="stat"><div class="n">5,000+</div><div class="l">specials in the bank</div></div>
+      <div class="stat"><div class="n">300</div><div class="l">jersey cows on our own farm</div></div>
+    </div>
+    <div class="footer">
+      <span>Gelato Messina &middot; 2026</span>
+      <img class="wordmark" src="../logo/svg/logo-primary-cocoa.svg" alt="Gelato Messina" />
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gelato Messina — Title Slide</title>
+<link rel="stylesheet" href="../tokens/tokens.css" />
+<link rel="stylesheet" href="../fonts/fonts.css" />
+<style>
+  html, body { margin: 0; }
+  /* 16:9 slide canvas */
+  .slide {
+    width: 1280px; height: 720px; box-sizing: border-box;
+    background: var(--brand-accent-primary);
+    color: var(--brand-text-primary);
+    font-family: var(--type-body), system-ui, sans-serif;
+    padding: 80px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.2em; font-size: 18px; font-weight: 600; }
+  .headline {
+    font-family: var(--type-display), sans-serif;
+    text-transform: uppercase;
+    letter-spacing: var(--type-tracking-display);
+    line-height: 0.92;
+    font-size: 116px; margin: 0; max-width: 16ch;
+  }
+  .row { display: flex; align-items: center; justify-content: space-between; }
+  .wordmark { height: 36px; }
+  .subtitle { font-size: 22px; max-width: 40ch; }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="eyebrow">Gelato Messina</div>
+    <h1 class="headline">Mad professors of gelato</h1>
+    <div class="row">
+      <p class="subtitle">Every flavour, its own recipe. Made fresh, in-house, daily — since 2002.</p>
+      <img class="wordmark" src="../logo/svg/logo-primary-cocoa.svg" alt="Gelato Messina" />
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+/* Gelato Messina — base styles.
+ * Import this once at the root of a consuming app. It pulls in the tokens
+ * and the self-hosted fonts, then sets sensible brand defaults on base
+ * elements so unstyled content already reads as Messina.
+ */
+
+@import "../tokens/tokens.css";
+@import "../fonts/fonts.css";
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--brand-bg-default);
+  color: var(--brand-text-primary);
+  font-family: var(--type-body), system-ui, sans-serif;
+  font-weight: 400;
+  font-size: var(--type-scale-base);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Headings use the display face, set tight per the brand guideline (tracking -50). */
+h1, h2, h3, h4 {
+  font-family: var(--type-display), var(--type-body), system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: var(--type-tracking-display);
+  line-height: 1.02;
+  color: var(--brand-text-primary);
+  margin: 0 0 var(--space-4);
+  text-transform: uppercase;
+}
+
+h1 { font-size: var(--type-scale-4xl); }
+h2 { font-size: var(--type-scale-3xl); }
+h3 { font-size: var(--type-scale-2xl); }
+h4 { font-size: var(--type-scale-xl); }
+
+p { margin: 0 0 var(--space-4); }
+
+a {
+  color: var(--brand-text-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+a:hover { color: var(--brand-accent-secondary); }
+
+:focus-visible {
+  outline: 3px solid var(--brand-focus-ring);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--brand-accent-primary);
+  color: var(--brand-text-primary);
+}

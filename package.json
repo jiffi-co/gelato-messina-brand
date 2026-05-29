@@ -1,0 +1,35 @@
+{
+  "name": "@jiffi-co/gelato-messina-brand",
+  "version": "0.1.0",
+  "description": "Brand-as-code system for Gelato Messina — tokens, fonts, logos, components and brand docs.",
+  "license": "UNLICENSED",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "tokens": "node scripts/generate-tokens.mjs"
+  },
+  "exports": {
+    "./tokens": "./tokens/tokens.ts",
+    "./tokens.json": "./tokens/tokens.json",
+    "./css": "./tokens/tokens.css",
+    "./tailwind": "./tailwind.preset.ts",
+    "./fonts": "./fonts/fonts.css",
+    "./styles": "./styles/globals.css",
+    "./components/*": "./components/*"
+  },
+  "files": [
+    "tokens",
+    "tailwind.preset.ts",
+    "fonts",
+    "logo",
+    "characters",
+    "patterns",
+    "components",
+    "examples",
+    "styles",
+    "brand",
+    "scripts",
+    "CLAUDE.md",
+    "AGENTS.md"
+  ]
+}

@@ -1,0 +1,42 @@
+Gelato Messina — brand asset licensing
+
+This repository packages Gelato Messina's brand as code for use by Gelato
+Messina and its appointed partners. It is not an open-source release. Usage of
+the brand assets (logos, characters, wallpaper, colours, copy) is governed by
+the engagement with Gelato Messina. Do not redistribute outside that scope.
+
+------------------------------------------------------------------------
+Fonts
+------------------------------------------------------------------------
+
+Poppins
+  Folder:   fonts/poppins/
+  Licence:  SIL Open Font License 1.1 (see fonts/poppins/LICENSE)
+  Status:   Open source, free to use and self-host. Redistributable under OFL.
+
+Neutral Face
+  Folder:   fonts/neutral-face/
+  Designer: Vadym Aksieiev
+  Licence:  Free for commercial and non-commercial projects (see
+            fonts/neutral-face/LICENSE).
+  Status:   The woff2/woff here are derived from the OTF originals in the
+            Gelato Messina asset pack, self-hosted for brand work. Confirm
+            current terms with the designer before redistributing standalone.
+
+No Adobe Fonts / Typekit dependencies are used in this repo.
+
+------------------------------------------------------------------------
+Logos, characters, wallpaper, photography
+------------------------------------------------------------------------
+
+The MESSINA wordmark, Est. 2002 mark, box logo, the Fluffy Scoop
+illustrations and the Messina wallpaper are the property of Gelato Messina.
+All rights reserved. Use only within authorised Gelato Messina work, per the
+rules in brand/visual-system.md.
+
+------------------------------------------------------------------------
+Colours, tokens, copy and docs
+------------------------------------------------------------------------
+
+The palette, tokens, brand documentation and example copy describe the Gelato
+Messina brand and are for use in producing Gelato Messina materials.

@@ -1,0 +1,75 @@
+/* GENERATED from tokens/tokens.json by scripts/generate-tokens.mjs — do not edit by hand. */
+
+:root {
+  --palette-pistachio-base: #d7e69c;
+  --palette-burnt-orange-base: #d36922;
+  --palette-cocoa-base: #5b3720;
+  --palette-cherry-base: #af282e;
+  --palette-blood-orange-base: #be3c27;
+  --palette-cream-base: #fff7e1;
+  --palette-charcoal-base: #2b2c30;
+  --palette-black-base: #000000;
+  --palette-white-base: #ffffff;
+  --palette-deep-green-base: #263519;
+  --palette-vibrant-red-base: #e91d28;
+  --type-display: Neutral Face;
+  --type-body: Poppins;
+  --type-scale-xs: 0.75rem;
+  --type-scale-sm: 0.875rem;
+  --type-scale-base: 1rem;
+  --type-scale-lg: 1.25rem;
+  --type-scale-xl: 1.5rem;
+  --type-scale-2xl: 2rem;
+  --type-scale-3xl: 2.75rem;
+  --type-scale-4xl: 3.75rem;
+  --type-scale-5xl: 5rem;
+  --type-tracking-display: -0.03em;
+  --type-tracking-body: 0em;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+  --radius-sm: 0.25rem;
+  --radius-default: 0.625rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 9999px;
+}
+
+/* Semantic aliases — the consumer-facing layer. Override these per mode, never the primitives. */
+:root {
+  --brand-bg-default: var(--palette-cream-base);
+  --brand-bg-raised: var(--palette-white-base);
+  --brand-bg-inverse: var(--palette-cocoa-base);
+  --brand-bg-contrast: var(--palette-charcoal-base);
+  --brand-text-primary: var(--palette-cocoa-base);
+  --brand-text-inverse: var(--palette-cream-base);
+  --brand-text-subtle: var(--palette-charcoal-base);
+  --brand-accent-primary: var(--palette-pistachio-base);
+  --brand-accent-secondary: var(--palette-burnt-orange-base);
+  --brand-accent-warm: var(--palette-cherry-base);
+  --brand-accent-deep: var(--palette-blood-orange-base);
+  --brand-action-bg: var(--palette-cocoa-base);
+  --brand-action-text: var(--palette-cream-base);
+  --brand-action-hover: var(--palette-charcoal-base);
+  --brand-border-default: var(--palette-cocoa-base);
+  --brand-focus-ring: var(--palette-burnt-orange-base);
+}
+
+[data-brand-mode="creative"] {
+  --brand-accent-primary: #263519;
+  --brand-action-bg: #263519;
+  --brand-border-default: #263519;
+  --brand-focus-ring: #263519;
+}
+
+[data-brand-mode="eats"] {
+  --brand-accent-primary: #e91d28;
+  --brand-action-bg: #e91d28;
+  --brand-border-default: #e91d28;
+  --brand-focus-ring: #e91d28;
+}
